@@ -1,2 +1,2 @@
 #Schema
--Placeholder for schema
+*Placeholder for schema
