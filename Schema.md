@@ -1,5 +1,3 @@
-# Schema
-
 Use https://www.tablesgenerator.com/markdown_tables
 
 
