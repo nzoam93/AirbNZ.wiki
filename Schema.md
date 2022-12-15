@@ -1,5 +1,4 @@
 # Schema
-* Placeholder for schema
 
 Use https://www.tablesgenerator.com/markdown_tables
 
