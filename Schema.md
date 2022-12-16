@@ -12,12 +12,12 @@ Use https://www.tablesgenerator.com/markdown_tables
 
 ##Listings
 | column name | data type |             details            |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| host_id     | integer   | not null, indexed, foreign key |
-| title       | string    | not null                       |
-| description | text      | not null                       |
-| location    | string    | not null, indexed              |
-| price       | float     | not null                       |
-| num_beds    | integer   | not null                       |
-| num_baths   | integer   | not null                       |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `host_id`     | integer   | not null, indexed, foreign key |
+| `title`       | string    | not null                       |
+| `description` | text      | not null                       |
+| `location`    | string    | not null, indexed              |
+| `price`       | float     | not null                       |
+| `num_beds`    | integer   | not null                       |
+| `num_baths`   | integer   | not null                       |
