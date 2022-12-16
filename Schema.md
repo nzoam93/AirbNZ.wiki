@@ -10,7 +10,7 @@ Use https://www.tablesgenerator.com/markdown_tables
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 
-##Listings
+## Listings
 | column name | data type |             details            |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
