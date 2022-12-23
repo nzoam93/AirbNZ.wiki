@@ -9,12 +9,13 @@
 + `GET /api/session` - restore session
 + `POST /api/session` - log in
 + `DELETE /api/session` - log out
-### `chirps`
+### `listings`
 + `GET /api/chirps` - returns relevant chirps (filtered by data/params)
 + `GET /api/chirps/:id` - returns chirp
 + `POST /api/chirps` - creates a chirp
 + `PATCH /api/chirps/:id` - edit a chirp
 + `DELETE /api/chirps/:id` - remove a chirp
-### `likes`
-+ `POST /api/likes` - like a chirp
-+ `DELETE /api/likes/:id` - unlike a chirp
+### `reservations`
++ `POST /api/reservations` - make a reservation
++ `PUT /api/reservations/:id/edit` - edit a reservation
++ `DELETE /api/likes/:id` - delete a reservation
