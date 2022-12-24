@@ -9,29 +9,44 @@ Use https://www.tablesgenerator.com/markdown_tables
 | `email`           | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
++ index on `username`, unique: true
++ index on `email`, unique: true
++ index on `session token`, unique: true 
 
 ## Listings
 | Column Name   | Data Type |             Details            |
 |---------------|-----------|--------------------------------|
-| `id`          | integer   | not null, primary key          |
+| `id`          | bigint    | not null, primary key          |
 | `owner_id`    | integer   | not null, indexed, foreign key |
 | `title`       | string    | not null                       |
 | `description` | text      | not null                       |
 | `location`    | string    | not null, indexed              |
 | `price`       | float     | not null                       |
 | `num_beds`    | integer   | not null                       |
-| `num_baths`   | integer   | not null                       |
-* belongs to user (the owner is a user)
+| `num_baths`   | float     | not null                       |
++ index on `owner_id`
++ `owner_id` foreign key referencing `users` table primary key
 
 ## Reservations
 | Column Name      | Data Type | Details                        |
 |------------------|-----------|--------------------------------|
-| `id`             | integer   | not null, primary key          |
+| `id`             | bigint    | not null, primary key          |
 | `reserver_id`    | integer   | not null, indexed, foreign key |
 | `listing_id`     | integer   | not null, indexed, foreign key |
 | `check_in_date`  | datetime  | not null                       |
 | `check_out_date` | datetime  | not null                       |
 | `num_guests`     | integer   | not null                       |
++ `reserver_id` foreign key referencing `users` table primary key 
++ `listing_id` foreign key referencing `listings` table primary key 
 
-* belongs to user (the reserver is a user)
-* belongs to listing (a reservation is for a particular listing)
+## Reviews
+| Column Name      | Data Type | Details                        |
+|------------------|-----------|--------------------------------|
+| `id`             | bigint    | not null, primary key          |
+| `reserver_id`    | integer   | not null, indexed, foreign key |
+| `listing_id`     | integer   | not null, indexed, foreign key |
+| `title`          | string    | not null                       |
+| `body`           | string    | not null                       |
++ `reserver_id` foreign key referencing `users` table primary key 
++ `listing_id` foreign key referencing `listings` table primary key 
+
