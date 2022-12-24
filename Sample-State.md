@@ -16,43 +16,52 @@
     listings: {
         1: {
            id: 1, 
-           owner_id: 5,
+           ownerId: 5,
            title: "4 bedroom home",
            description: "With 4 beds, we can fit your family!",
            location: "Oakland, CA",
            price: $127,
-           num_beds: 4,
-           num_baths: 2
+           numBeds: 4,
+           numBaths: 2
         },
         2: {
            id: 2, 
-           owner_id: 10,
+           ownerId: 10,
            title: "2-bedroom home",
            description: "Lovely one-of-a-kind home!",
            location: "Redwood City, CA",
            price: $94,
-           num_beds: 2,
-           num_baths: 1
+           numBeds: 2,
+           numBaths: 1
         }
     },
     reservations: {
       1: {
         id: 1,
-        reserver_id: 10,
-        listing_id: 1,
-        check_in_date: 12/24/22,
-        check_out_date: 12/27/22,
-        num_guests: 4
+        reserverId: 10,
+        listingId: 1,
+        checkInDate: 12/24/22,
+        checkOutDate: 12/27/22,
+        numGuests: 4
       },
       2: {
         id: 2,
-        reserver_id: 5,
-        listing_id: 2,
-        check_in_date: 12/24/22,
-        check_out_date: 12/27/22,
-        num_guests: 2
+        reserverId: 5,
+        listingId: 2,
+        checkInDate: 12/24/22,
+        checkOutDate: 12/27/22,
+        numGuests: 2
       }
-    }
+    },
+    reviews: {
+      1: {
+        id: 1,
+        reserverId: 10,
+        listingId: 1,
+        title: 'Great Place!",
+        body: 'I loved my stay at this location!',
+        numGuests: 4
+      }
   }, 
   ui: {
     loading: true/false,
@@ -60,7 +69,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    HouseForm: ["House form body cannot be blank"],
+    listingForm: ["Listing form body cannot be blank"],
   },
   session: { currentUserId: 10 }
 }
