@@ -59,8 +59,7 @@
         reserverId: 10,
         listingId: 1,
         title: 'Great Place!",
-        body: 'I loved my stay at this location!',
-        numGuests: 4
+        body: 'I loved my stay at this location!'
       }
   }, 
   ui: {
