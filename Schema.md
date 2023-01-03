@@ -20,7 +20,10 @@ Use https://www.tablesgenerator.com/markdown_tables
 | `owner_id`    | integer   | not null, indexed, foreign key |
 | `title`       | string    | not null                       |
 | `description` | text      | not null                       |
-| `location`    | string    | not null, indexed              |
+| `address`     | string    | not null                       |
+| `city`        | string    | not null, indexed              |
+| `state`       | string    | not null                       |
+| `zip_code`    | integer   | not null                       |
 | `price`       | float     | not null                       |
 | `num_beds`    | integer   | not null                       |
 | `num_baths`   | float     | not null                       |
