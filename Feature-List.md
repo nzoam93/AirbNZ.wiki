@@ -1,7 +1,7 @@
 # Feature List
 
 ### 1. Hosting
-+ Site will be hosted on render.io
++ Site will be hosted on render.com
 
 ### 2. User Authentication (12/23/22, 2 days)
 + User can sing up, sign in, log out
