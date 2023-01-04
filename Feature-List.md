@@ -4,7 +4,7 @@
 + Site will be hosted on render.com
 
 ### 2. User Authentication (12/23/22, 2 days)
-+ User can sing up, sign in, log out
++ User can sign up, sign in, log out
 + Users can use a demo login to try the site
 + Users cannot use certain features without logging in 
 
