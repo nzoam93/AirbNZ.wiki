@@ -27,6 +27,8 @@ Use https://www.tablesgenerator.com/markdown_tables
 | `price`       | float     | not null                       |
 | `num_beds`    | integer   | not null                       |
 | `num_baths`   | float     | not null                       |
+| `num_guests`  | float     | not null                       |
+
 + index on `owner_id`
 + `owner_id` foreign key referencing `users` table primary key
 
