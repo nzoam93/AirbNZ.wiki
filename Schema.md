@@ -48,7 +48,7 @@ Use https://www.tablesgenerator.com/markdown_tables
 | Column Name      | Data Type | Details                        |
 |------------------|-----------|--------------------------------|
 | `id`             | bigint    | not null, primary key          |
-| `reserver_id`    | integer   | not null, indexed, foreign key |
+| `reviewer_id`    | integer   | not null, indexed, foreign key |
 | `listing_id`     | integer   | not null, indexed, foreign key |
 | `title`          | string    | not null                       |
 | `body`           | string    | not null                       |
