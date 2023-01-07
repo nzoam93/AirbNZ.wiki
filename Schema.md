@@ -52,6 +52,7 @@ Use https://www.tablesgenerator.com/markdown_tables
 | `listing_id`     | integer   | not null, indexed, foreign key |
 | `title`          | string    | not null                       |
 | `body`           | string    | not null                       |
+| `star_rating`    | integer   | not null                       |
 + `reserver_id` foreign key referencing `users` table primary key 
 + `listing_id` foreign key referencing `listings` table primary key 
 
