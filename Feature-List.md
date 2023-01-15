@@ -8,10 +8,9 @@
 + Users can use a demo login to try the site
 + Users cannot use certain features without logging in 
 
-### 3. Listings -CRUD- (1/3/23, 2 days)
-+ Users will be able to list homes
+### 3. Listings -R- (1/3/23, 2 days)
++ Users will be able to view all available homes
 + Users will be able to view a specific home
-+ Users will be able to edit or remove a listing
 
 ### 4. Reservations -CRUD- (1/5/23, 2 days)
 + Users will be able to make a reservation for a specific listing
