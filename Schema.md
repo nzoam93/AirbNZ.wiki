@@ -28,6 +28,8 @@ Use https://www.tablesgenerator.com/markdown_tables
 | `num_beds`    | integer   | not null                       |
 | `num_baths`   | float     | not null                       |
 | `num_guests`  | float     | not null                       |
+| `latitude`    | float     | not null                       |
+| `longitude`   | float     | not null                       |
 
 + index on `owner_id`
 + `owner_id` foreign key referencing `users` table primary key
