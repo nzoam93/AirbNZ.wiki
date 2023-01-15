@@ -1,33 +1,14 @@
 # Frontend Routes
 
 + `/` 
-  + `Homepage`
-
-+ `/signup`
-  + `SignUpForm`
-
-+ `/login`
-  + `LoginForm`
+  + `Homepage and listings index page`
 
 + `/users/:userId`
-  + `CurrentListings`     (for a user who is making a listing)
   + `CurrentReservations` (for a user who is making a reservation)
-
-+ `/listings`
-  + `AllListings`
 
 + `/listings/:id`
   + `Listing`
-  + `Review`
-
-+ `/listings/new`
-  + `CreateNewListing`
-
-+ `/listings/edit`
-  + `EditListing`
-
-+ `/listings/delete`
-  + `RemoveListings`
+  + `Reviews for that listing`
 
 + `/reservations`
   + `AllReservations`
