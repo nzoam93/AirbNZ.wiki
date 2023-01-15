@@ -15,9 +15,6 @@
 ### `listings`
 + `GET /api/listings` - listings index (see all listings) 
 + `GET /api/listings/:id` - listings show (see specific listing)
-+ `POST /api/listings` - listings create (create a listing)
-+ `PATCH /api/listings/:id` - listings edit (edit a listing)
-+ `DELETE /api/listings/:id` - listings delete (remove a listing)
 
 ### `reservations`
 + `GET /api/reservations` - reservations index (see all of a user's reservations) 
